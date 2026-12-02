@@ -27,7 +27,9 @@
 
 Апрель 2026 — настоящее время · PC · Unreal Engine 5.6
 
-[Страница в Steam](https://store.steampowered.com/app/3629430/DREADMOOR/)
+[Страница в Steam](https://store.steampowered.com/app/3629430/DREADMOOR/) · [Трейлер проекта в MP4](_attachments/DREADMOOR/DREADMOOR-Trailer.mp4)
+
+https://github.com/user-attachments/assets/fcb8119f-03f0-407c-9e56-daa25db02c55
 
 #### Автоматизированное тестирование UI
 
